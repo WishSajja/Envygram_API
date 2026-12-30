@@ -1,0 +1,35 @@
+# Build output
+bin/
+obj/
+
+# IDE / editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.sln.iml
+
+# Secrets and local-only config (real secrets live in .NET user-secrets)
+appsettings.*.Local.json
+secrets.json
+*.pfx
+*.pem
+.env
+.env.*
+
+# Logs / temp
+*.log
+logs/
+*.tmp
+*.bak
+
+# Test / coverage output
+TestResults/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
